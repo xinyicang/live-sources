@@ -12,20 +12,20 @@
     "sources": 135
   },
   "地方": {
-    "channels": 245,
-    "sources": 321
+    "channels": 244,
+    "sources": 319
   },
   "港澳": {
     "channels": 16,
     "sources": 22
   },
   "国际": {
-    "channels": 141,
-    "sources": 150
+    "channels": 143,
+    "sources": 153
   },
   "其他": {
-    "channels": 133,
-    "sources": 137
+    "channels": 132,
+    "sources": 136
   },
   "_total": {
     "channels": 646,
