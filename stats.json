@@ -9,29 +9,29 @@
   },
   "卫视": {
     "channels": 45,
-    "sources": 135
+    "sources": 137
   },
   "地方": {
-    "channels": 247,
-    "sources": 323
+    "channels": 259,
+    "sources": 339
   },
   "港澳": {
     "channels": 16,
     "sources": 22
   },
   "国际": {
-    "channels": 142,
-    "sources": 151
+    "channels": 140,
+    "sources": 149
   },
   "其他": {
-    "channels": 131,
-    "sources": 135
+    "channels": 133,
+    "sources": 137
   },
   "_total": {
-    "channels": 647,
-    "sources": 903,
-    "probed": 904,
-    "ok": 904,
+    "channels": 659,
+    "sources": 921,
+    "probed": 924,
+    "ok": 924,
     "mode": "aggregate"
   }
 }
