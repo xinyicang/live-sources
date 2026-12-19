@@ -4,11 +4,11 @@
     "sources": 18
   },
   "央视": {
-    "channels": 51,
-    "sources": 117
+    "channels": 50,
+    "sources": 118
   },
   "卫视": {
-    "channels": 46,
+    "channels": 45,
     "sources": 135
   },
   "地方": {
@@ -20,18 +20,18 @@
     "sources": 22
   },
   "国际": {
-    "channels": 142,
-    "sources": 152
+    "channels": 141,
+    "sources": 151
   },
   "其他": {
     "channels": 134,
     "sources": 138
   },
   "_total": {
-    "channels": 651,
+    "channels": 648,
     "sources": 905,
-    "probed": 907,
-    "ok": 907,
+    "probed": 906,
+    "ok": 906,
     "mode": "aggregate"
   }
 }
