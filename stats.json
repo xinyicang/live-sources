@@ -12,7 +12,7 @@
     "sources": 135
   },
   "地方": {
-    "channels": 246,
+    "channels": 247,
     "sources": 322
   },
   "港澳": {
@@ -20,18 +20,18 @@
     "sources": 22
   },
   "国际": {
-    "channels": 144,
+    "channels": 143,
     "sources": 153
   },
   "其他": {
-    "channels": 132,
-    "sources": 136
+    "channels": 133,
+    "sources": 137
   },
   "_total": {
-    "channels": 647,
-    "sources": 903,
-    "probed": 906,
-    "ok": 906,
+    "channels": 648,
+    "sources": 904,
+    "probed": 905,
+    "ok": 905,
     "mode": "aggregate"
   }
 }
